@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <div class="card" role="region" aria-labelledby="appTitle">
+      <header class="card-header">
+        <div class="logo">☁️</div>
+        <h1 id="appTitle">Weather App</h1>
+      </header>
+
+      <form id="searchForm" class="search" autocomplete="off">
+        <label for="cityInput" class="sr-only">City name</label>
+        <input id="cityInput" name="city" type="text" placeholder="Enter city name" />
+
+        <button id="searchBtn" type="submit">Get Weather</button>
+      </form>
+
+      <div id="feedback" class="feedback hidden" aria-live="polite"></div>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
